@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "230631679922",
+    "project_id": "firstauthapp-34b8e",
+    "storage_bucket": "firstauthapp-34b8e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230631679922:android:671854ca664b0f8e6ca6ab",
+        "android_client_info": {
+          "package_name": "com.firstauthapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "230631679922-vuom2afmuis333f1qs8knhrl4q9att9f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAX7Qo9qJ_fGY2ya1-7BtAcwZz1hePCzlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "230631679922-vuom2afmuis333f1qs8knhrl4q9att9f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
